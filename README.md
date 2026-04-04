@@ -2,6 +2,15 @@
 
 A powerful, cross-platform desktop application that enables users to visually map and analyze Wi-Fi signal coverage across physical floorplans. By mapping measurement points manually as you walk around, the application harnesses mathematical Inverse Distance Weighting (IDW) interpolation to generate dynamic, color-coded heatmaps representing absolute network reach and degradation.
 
+## 📸 Examples & Visualizations
+
+![Wall Degradation Analytics](docs/medium_signal.png)
+*Visualizing physical barriers: Notice how signals (Yellow/Green) organically scatter and decay immediately behind complex architectural structures and walls.*
+
+![External Access Point Penetration](docs/access_point_outside.png)
+*Tracking external origin vectors: In this example, the Access Point is entirely outside the floorplan bounds, cleanly mapping exactly how much external connectivity penetrates the interior (Red zones).*
+
+
 ## 🚀 Features
 
 - **Project & Floorplan Management:** Organize mapping workflows into distinct projects, and upload custom architectural floorplans for context.
